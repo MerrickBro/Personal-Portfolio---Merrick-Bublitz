@@ -100,6 +100,9 @@ document.addEventListener('mousemove', (e) => {
 
 // Update screen position on scroll
 window.addEventListener("wheel", (e) => {
+    let content = e.target.closest(".screenContent");
+    if (content && content.scrollHeight > content.clientHeight) return;
+
     if (e.deltaY < 0) {
         targetZoom = Math.min(2.0, targetZoom + ZOOM_SPEED);
     } else {
