@@ -268,9 +268,16 @@ ul {
 .screenContent {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: safe center;
   align-items: left;
-  height: 100%;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.screenContent > * {
+  flex-shrink: 0;
 }
 
 #musicPlayer {
