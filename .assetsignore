@@ -3,3 +3,7 @@
 node_modules/
 .assetsignore
 wrangler.jsonc
+.gitignore
+.dev.vars*
+.env*
+*.md

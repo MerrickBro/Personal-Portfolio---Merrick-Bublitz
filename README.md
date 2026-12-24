@@ -1,3 +1,17 @@
+# Merrick Bublitz Portfolio
+
+A single page portfolio styled as a retro terminal monitor, live at https://portfolio.merrickbro.org. Plain HTML, CSS and JavaScript with no build step or dependencies.
+
+- `index.html`: every screen (menu, skills, projects, experience, settings)
+- `app.js`: music player, cursor and tilt, screen switching, settings
+- `css/`: layout (`global.css`) and colors (`coloring.css`)
+- `assets/`, `fonts/`, `music/`: media served with the page
+- `wrangler.jsonc`: Cloudflare Workers static assets config. Files listed in `.assetsignore` are not served.
+
+To run it locally, use `python3 -m http.server` or `npx wrangler dev` from this folder.
+
+The original class assignment is below.
+
 # Personal Portfolio Project
 
 For your last project as part of the web unit, you are to build a personal portfolio.
